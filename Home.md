@@ -9,6 +9,7 @@
 # input
 * 5V DC
 * DS18B20 temperature sensor
+* BMP 180 barometric pressure sensor
 
 # output
 * 5V relay
