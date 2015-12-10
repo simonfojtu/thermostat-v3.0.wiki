@@ -13,7 +13,7 @@
 * DHT 11 humidity sensor
 
 # output
-* 5V relay
+* transistor to drive 5V relay
 
 # on-board
 * 5V to 3.3V regulator for ESP
