@@ -6,18 +6,18 @@
  * control week schedule
 * break-out all IO pins to enable future expansions
 
-# input
+## input
 * 5V DC
 * DS18B20 temperature sensor
 
 
-# output
+## output
 * transistor to drive 5V relay
 
-# on-board
+## on-board
 * 5V to 3.3V regulator for ESP
 
-# esp8266-12-q
+## esp8266-12-q
 
 * GPIO0 - pulled-up (10k), grounded for flashing
 * GPIO15 - must be grounded
