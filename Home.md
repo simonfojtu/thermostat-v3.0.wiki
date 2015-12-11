@@ -11,6 +11,7 @@
 * DS18B20 temperature sensor
 * BMP 180 barometric pressure sensor
 * DHT 11 humidity sensor
+* RFM69 transciever
 
 # output
 * transistor to drive 5V relay
@@ -24,3 +25,13 @@
 * GPIO15 - must be grounded
 * CH_PD/EN - pulled-up (10k)
 * RESET - pulled-up (10k) - button/jumper for reset
+
+# RFM69
+
+* DIO0 - interrupt
+* MOSI
+* MISO
+* SCK
+* NSS - chip select
+* ANA - antenna
+* 3.3V power supply
