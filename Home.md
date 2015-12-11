@@ -9,9 +9,7 @@
 # input
 * 5V DC
 * DS18B20 temperature sensor
-* BMP 180 barometric pressure sensor
-* DHT 11 humidity sensor
-* RFM69 transciever
+
 
 # output
 * transistor to drive 5V relay
@@ -26,7 +24,15 @@
 * CH_PD/EN - pulled-up (10k)
 * RESET - pulled-up (10k) - button/jumper for reset
 
-# RFM69
+
+
+# Stretch goals / dreams
+
+* BMP 180 barometric pressure sensor
+* DHT 11 humidity sensor
+* RFM69 transciever
+
+## RFM69
 
 * DIO0 - interrupt
 * MOSI
