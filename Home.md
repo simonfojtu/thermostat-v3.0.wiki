@@ -42,6 +42,8 @@
 * ANA - antenna
 * 3.3V power supply
 
+
 # References
-[1] http://www.addicore.com/ESP8266-ESP-12-p/ad247.htm
-[2] http://www.instructables.com/id/Getting-Started-with-the-ESP8266-ESP-12/?ALLSTEPS
+
+* [1] http://www.addicore.com/ESP8266-ESP-12-p/ad247.htm
+* [2] http://www.instructables.com/id/Getting-Started-with-the-ESP8266-ESP-12/?ALLSTEPS
