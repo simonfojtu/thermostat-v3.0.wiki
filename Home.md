@@ -41,3 +41,6 @@
 * NSS - chip select
 * ANA - antenna
 * 3.3V power supply
+
+# References
+[1] http://www.addicore.com/ESP8266-ESP-12-p/ad247.htm
