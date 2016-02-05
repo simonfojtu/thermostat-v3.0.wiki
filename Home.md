@@ -25,7 +25,8 @@
 * CH_PD/EN - pulled-up (10k)
 * RESET - pulled-up (10k) - button/jumper for reset
 
-
+# ESP8266
+[[esp8266-flashing-notes]]
 
 # Stretch goals / dreams
 
