@@ -18,13 +18,6 @@
 ## on-board
 * 5V to 3.3V regulator for ESP
 
-## esp8266-12-q
-
-* GPIO0 - pulled-up (10k), grounded for flashing
-* GPIO15 - must be grounded
-* CH_PD/EN - pulled-up (10k)
-* RESET - pulled-up (10k) - button/jumper for reset
-
 # ESP8266
 [[esp8266-flashing-notes]]
 
